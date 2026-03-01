@@ -1,23 +1,56 @@
-
+/* Headings */
 
 h1 {
   font-size: 40px;
-  font-family: Arial
+  font-family: Arial, sans-serif;
 }
+
 h2 {
   font-size: 25px;
-  font-family: Arial
+  font-family: Arial, sans-serif;
 }
+
 h3 {
-  font-family: Arial
+  font-family: Arial, sans-serif;
 }
+
+/* Paragraph */
+
 p {
   font-size: 14px;
-  font-family: Arial
+  font-family: Arial, sans-serif;
 }
+
+/* Header Section */
+
 div {
-  background-color: blue;
+  background-color: blue;   /* Final header color */
   text-align: right;
+  padding: 10px;
 }
 
+/* Table Styling */
 
+table {
+  width: 100%;
+  border-collapse: collapse;
+  font-family: Arial, sans-serif;
+}
+
+td {
+  padding: 8px;
+  border-bottom: 1px solid #ddd;
+}
+
+tr:nth-child(odd) {
+  background-color: #f2f2f2;
+}
+
+/* Link Styling */
+
+a {
+  font-family: Arial, sans-serif;
+  text-decoration: none;
+  color: blue;
+  font-weight: bold;
+}
